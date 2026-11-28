@@ -1,1 +1,38 @@
-# ZC-Studio
+# ZC Studio - Beta
+
+Free tools for [PureBasic](https://www.purebasic.com), made by **Zeb & Claude**.
+They began as add-ons for E-PBIde (an enhanced PureBasic IDE) and work just as well from the normal PureBasic IDE:
+*Tools > Configure Tools*, point it at the exe, no arguments needed.
+
+**Download: see [Releases](https://github.com/sZebuddi/ZC-Studio/releases)** - one zip per tool, unzip anywhere.
+
+## Please read first
+
+- **Needs PureBasic 6.10 or later** to build anything - the tools, and everything the Designer makes, use the WebViewGadget (new in 6.10). Older versions stop with a clear message.
+- **Windows only for the moment** (made and tested on Windows 10 / 11). There are Linux parts in the code, but they haven't been tested yet.
+- Needs the Microsoft Edge **WebView2** runtime - part of Windows 11, and already on almost every Windows 10 PC.
+- **Don't add DarkMode, ObjectTheme or any other dark-theme include** to these or to what the Designer makes. They're made for windows full of normal gadgets; on a WebView-only window they paint grey behind the page and make resizing lag. The page draws its own dark theme and the title bar is made dark through Windows - nothing else is needed.
+- It's a **beta** - reports and ideas are welcome on the PureBasic forum thread.
+
+## The tools
+
+### ZC Studio Designer v1.9 Beta
+A drag-and-drop designer for WebView GUIs - 30 widgets (buttons, inputs, tables, charts, gauges, knobs, LEDs, a terminal, a code box ...). **Generate** writes a .pb, a Dialog .xml and the .html page that compile straight away.
+- Events arrive in a normal **main event loop** - a `Select` on the control's name, one `Case` each.
+- Alignment guides while you drag; anchors, **Auto anchors** or **Scale all** for resizable windows.
+- Generating again never wipes your code - **Keep my code** is the default.
+- Two example designs included.
+- What you make is **yours** - the generated files carry no licence of ours.
+
+### ZC Studio Constant Finder v1.8 Beta
+Every PureBasic constant in one fast search, straight from your own compiler. Search by name or value (plain or regex), see which commands each `#PB_` constant is used with (from the PureBasic documentation), open its help page, and insert it into the IDE at the cursor.
+
+### ZC Studio Icon Maker v6 Beta
+Drop an image, tick the sizes, save one .ico with all of them (16 to 256, 32-bit, 256 stored as PNG). **Make transparent** removes white or any colour you click on - the background only or everywhere - with a tolerance and a soft edge. Every size is shown at its real size before you save.
+
+## Licence
+
+The tools: **ZC Non-Commercial Licence 1.0** - free for non-commercial use with credit to Zeb & Claude; commercial use only with Zeb's written permission. See [ZC-NC-LICENCE.txt](ZC-NC-LICENCE.txt).
+Anything you make with them is yours.
+
+Not made or supported by Fantaisie Software.
