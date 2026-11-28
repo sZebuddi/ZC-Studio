@@ -4,7 +4,10 @@ Free tools for [PureBasic](https://www.purebasic.com), made by **Zeb & Claude**.
 They began as add-ons for E-PBIde (an enhanced PureBasic IDE) and work just as well from the normal PureBasic IDE:
 *Tools > Configure Tools*, point it at the exe, no arguments needed.
 
-**Download: see [Releases](https://github.com/sZebuddi/ZC-Studio/releases)** - one zip per tool, unzip anywhere.
+**Download** - one zip per tool, unzip anywhere:
+- [ZCStudio_Designer_v1.9_Beta.zip](https://github.com/sZebuddi/ZC-Studio/raw/main/downloads/ZCStudio_Designer_v1.9_Beta.zip)
+- [ZCStudio_ConstantFinder_v1.8_Beta.zip](https://github.com/sZebuddi/ZC-Studio/raw/main/downloads/ZCStudio_ConstantFinder_v1.8_Beta.zip)
+- [ZCStudio_IconMaker_v6_Beta.zip](https://github.com/sZebuddi/ZC-Studio/raw/main/downloads/ZCStudio_IconMaker_v6_Beta.zip)
 
 ## Please read first
 
