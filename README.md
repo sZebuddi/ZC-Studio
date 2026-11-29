@@ -5,7 +5,7 @@ They began as add-ons for E-PBIde (an enhanced PureBasic IDE) and work just as w
 *Tools > Configure Tools*, point it at the exe, no arguments needed.
 
 **Download** - one zip per tool, unzip anywhere:
-- [ZCStudio_Designer_v2.1_Beta.zip](https://github.com/sZebuddi/ZC-Studio/raw/main/downloads/ZCStudio_Designer_v2.1_Beta.zip)
+- [ZCStudio_Designer_v2.2_Beta.zip](https://github.com/sZebuddi/ZC-Studio/raw/main/downloads/ZCStudio_Designer_v2.2_Beta.zip)
 - [ZCStudio_ConstantFinder_v1.8_Beta.zip](https://github.com/sZebuddi/ZC-Studio/raw/main/downloads/ZCStudio_ConstantFinder_v1.8_Beta.zip)
 - [ZCStudio_IconMaker_v6_Beta.zip](https://github.com/sZebuddi/ZC-Studio/raw/main/downloads/ZCStudio_IconMaker_v6_Beta.zip)
 
@@ -19,11 +19,14 @@ They began as add-ons for E-PBIde (an enhanced PureBasic IDE) and work just as w
 
 ## The tools
 
-### ZC Studio Designer v2.1 Beta
+### ZC Studio Designer v2.2 Beta
 A drag-and-drop designer for WebView GUIs - 30 widgets (buttons, inputs, tables, charts, gauges, knobs, LEDs, a terminal, a code box ...). **Generate** writes a .pb, a Dialog .xml and the .html page that compile straight away.
-- **Theme: Dark or Light** for the app you make - the design area shows it. *(new in 2.1)*
-- **Shift** while sizing a control keeps its shape. *(new in 2.1)*
-- **Select several controls** (drag a box, Ctrl / Shift + click, Ctrl+A) - move them together, align, spread evenly, same size. *(new in 2.0)*
+- **15 colour themes** for the app you make - ZC Dark / Light, GitHub Dark / Light, Dracula, Nord, One Dark, Monokai, Gruvbox, Solarized, Tokyo Night, Catppuccin, High Contrast. *(new in 2.2)*
+- **Test (F6)** - the design comes alive inside the designer, every event listed; no compiling. *(new in 2.2)*
+- **Own colours** per control - Text, Back and Accent. *(new in 2.2)*
+- **Save / Don't save / Cancel** when closing, opening or starting a new design with changes; a dark title bar from the start. *(new in 2.2)*
+- **Shift** while sizing a control keeps its shape. *(2.1)*
+- **Select several controls** (drag a box, Ctrl / Shift + click, Ctrl+A) - move them together, align, spread evenly, same size. *(2.0)*
 - Events arrive in a normal **main event loop** - a `Select` on the control's name, one `Case` each.
 - Alignment guides while you drag; anchors, **Auto anchors** or **Scale all** for resizable windows.
 - Generating again never wipes your code - **Keep my code** is the default.
