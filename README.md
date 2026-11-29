@@ -5,7 +5,7 @@ They began as add-ons for E-PBIde (an enhanced PureBasic IDE) and work just as w
 *Tools > Configure Tools*, point it at the exe, no arguments needed.
 
 **Download** - one zip per tool, unzip anywhere:
-- [ZCStudio_Designer_v2.2_Beta.zip](https://github.com/sZebuddi/ZC-Studio/raw/main/downloads/ZCStudio_Designer_v2.2_Beta.zip)
+- [ZCStudio_Designer_v2.2.1_Beta.zip](https://github.com/sZebuddi/ZC-Studio/raw/main/downloads/ZCStudio_Designer_v2.2.1_Beta.zip)
 - [ZCStudio_ConstantFinder_v1.8_Beta.zip](https://github.com/sZebuddi/ZC-Studio/raw/main/downloads/ZCStudio_ConstantFinder_v1.8_Beta.zip)
 - [ZCStudio_IconMaker_v6_Beta.zip](https://github.com/sZebuddi/ZC-Studio/raw/main/downloads/ZCStudio_IconMaker_v6_Beta.zip)
 
@@ -19,8 +19,10 @@ They began as add-ons for E-PBIde (an enhanced PureBasic IDE) and work just as w
 
 ## The tools
 
-### ZC Studio Designer v2.2 Beta
+### ZC Studio Designer v2.2.1 Beta
 A drag-and-drop designer for WebView GUIs - 30 widgets (buttons, inputs, tables, charts, gauges, knobs, LEDs, a terminal, a code box ...). **Generate** writes a .pb, a Dialog .xml and the .html page that compile straight away.
+- **A full PDF guide** with pictures - Help / F1 opens it; it can go in PureBasic's Help folder too. *(new in 2.2.1)*
+- **Remembers** its window size and place, and can open the last design at start (Settings). *(new in 2.2.1)*
 - **15 colour themes** for the app you make - ZC Dark / Light, GitHub Dark / Light, Dracula, Nord, One Dark, Monokai, Gruvbox, Solarized, Tokyo Night, Catppuccin, High Contrast. *(new in 2.2)*
 - **Test (F6)** - the design comes alive inside the designer, every event listed; no compiling. *(new in 2.2)*
 - **Own colours** per control - Text, Back and Accent. *(new in 2.2)*
