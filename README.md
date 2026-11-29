@@ -5,7 +5,7 @@ They began as add-ons for E-PBIde (an enhanced PureBasic IDE) and work just as w
 *Tools > Configure Tools*, point it at the exe, no arguments needed.
 
 **Download** - one zip per tool, unzip anywhere:
-- [ZCStudio_Designer_v2.2.1_Beta.zip](https://github.com/sZebuddi/ZC-Studio/raw/main/downloads/ZCStudio_Designer_v2.2.1_Beta.zip)
+- [ZCStudio_Designer_v2.3_Beta.zip](https://github.com/sZebuddi/ZC-Studio/raw/main/downloads/ZCStudio_Designer_v2.3_Beta.zip)
 - [ZCStudio_ConstantFinder_v1.8_Beta.zip](https://github.com/sZebuddi/ZC-Studio/raw/main/downloads/ZCStudio_ConstantFinder_v1.8_Beta.zip)
 - [ZCStudio_IconMaker_v6_Beta.zip](https://github.com/sZebuddi/ZC-Studio/raw/main/downloads/ZCStudio_IconMaker_v6_Beta.zip)
 
@@ -19,8 +19,13 @@ They began as add-ons for E-PBIde (an enhanced PureBasic IDE) and work just as w
 
 ## The tools
 
-### ZC Studio Designer v2.2.1 Beta
-A drag-and-drop designer for WebView GUIs - 30 widgets (buttons, inputs, tables, charts, gauges, knobs, LEDs, a terminal, a code box ...). **Generate** writes a .pb, a Dialog .xml and the .html page that compile straight away.
+### ZC Studio Designer v2.3 Beta
+A drag-and-drop designer for WebView GUIs - 31 widgets (a menu bar, buttons, inputs, tables, charts, gauges, knobs, LEDs, a terminal, a code box ...). **Generate** writes a .pb, a Dialog .xml and the .html page that compile straight away.
+- **Menus** - a Menu bar control and a Popup menu (right-click) on every control: one item per line, indent for submenus, shortcuts that work; a `Case` per item in the made .pb. *(new in 2.3)*
+- **Window handles** on both bottom corners, both sides and the bottom - size the design bigger or smaller (Shift keeps its shape); they stop at the controls (Alt = smaller anyway). *(new in 2.3)*
+- **Order** - Front / Forward / Backward / Back (Ctrl+] / Ctrl+[); the properties show each control's layer and what it is over / under. *(new in 2.3)*
+- **Cards are containers** - the controls on a card move with it; a **Frame** style (an outline with the title in its line, like a FrameGadget). *(new in 2.3)*
+- **Focus events** (gotfocus / lostfocus) as a window option; **Save as** a new name makes a new set of files. *(new in 2.3)*
 - **A full PDF guide** with pictures - Help / F1 opens it; it can go in PureBasic's Help folder too. *(new in 2.2.1)*
 - **Remembers** its window size and place, and can open the last design at start (Settings). *(new in 2.2.1)*
 - **15 colour themes** for the app you make - ZC Dark / Light, GitHub Dark / Light, Dracula, Nord, One Dark, Monokai, Gruvbox, Solarized, Tokyo Night, Catppuccin, High Contrast. *(new in 2.2)*
