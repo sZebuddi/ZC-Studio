@@ -8,7 +8,7 @@ They began as add-ons for E-PBIde (an enhanced PureBasic IDE) and work just as w
 - [ZCStudio_Designer_v2.4_Beta.zip](https://github.com/sZebuddi/ZC-Studio/raw/main/downloads/ZCStudio_Designer_v2.4_Beta.zip)
 - [ZCStudio_ConstantFinder_v1.8_Beta.zip](https://github.com/sZebuddi/ZC-Studio/raw/main/downloads/ZCStudio_ConstantFinder_v1.8_Beta.zip)
 - [ZCStudio_IconMaker_v6_Beta.zip](https://github.com/sZebuddi/ZC-Studio/raw/main/downloads/ZCStudio_IconMaker_v6_Beta.zip)
-- [ZCStudio_MDViewer_v1.1_Beta.zip](https://github.com/sZebuddi/ZC-Studio/raw/main/downloads/ZCStudio_MDViewer_v1.1_Beta.zip) *(new - with its source)*
+- [ZCStudio_MDViewer_v1.2_Beta.zip](https://github.com/sZebuddi/ZC-Studio/raw/main/downloads/ZCStudio_MDViewer_v1.2_Beta.zip) *(new - with its source)*
 
 ## Please read first
 
@@ -48,7 +48,7 @@ Every PureBasic constant in one fast search, straight from your own compiler. Se
 ### ZC Studio Icon Maker v6 Beta
 Drop an image, tick the sizes, save one .ico with all of them (16 to 256, 32-bit, 256 stored as PNG). **Make transparent** removes white or any colour you click on - the background only or everywhere - with a tolerance and a soft edge. Every size is shown at its real size before you save.
 
-### ZC Studio Markdown Viewer v1.1 Beta *(new)*
+### ZC Studio Markdown Viewer v1.2 Beta *(new)*
 Read your .md notes, nicely laid out. Open a folder (and its subfolders) and every Markdown file is listed with an instant filter; the page shows headings, tables, quotes, pictures, reference links and code blocks with PureBasic colouring, a table of contents that follows the scroll, search (Ctrl+F / F3), text size, Light / Dark, Copy on code blocks and Export to a standalone .html page. The open note reloads by itself when you edit it elsewhere. From the IDE's Tools menu, the argument `"%PATH"` lists the notes next to your current source.
 **The source is in the zip** (Source folder) - a small, complete example of a WebView tool: a threaded folder scan, JavaScript <-> PureBasic callbacks and a Markdown renderer with no libraries.
 
