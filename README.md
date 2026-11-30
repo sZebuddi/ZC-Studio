@@ -5,7 +5,7 @@ They began as add-ons for E-PBIde (an enhanced PureBasic IDE) and work just as w
 *Tools > Configure Tools*, point it at the exe, no arguments needed.
 
 **Download** - one zip per tool, unzip anywhere:
-- [ZCStudio_Designer_v2.4.1_Beta.zip](https://github.com/sZebuddi/ZC-Studio/raw/main/downloads/ZCStudio_Designer_v2.4.1_Beta.zip)
+- [ZCStudio_Designer_v2.4.2_Beta.zip](https://github.com/sZebuddi/ZC-Studio/raw/main/downloads/ZCStudio_Designer_v2.4.2_Beta.zip)
 - [ZCStudio_ConstantFinder_v1.8_Beta.zip](https://github.com/sZebuddi/ZC-Studio/raw/main/downloads/ZCStudio_ConstantFinder_v1.8_Beta.zip)
 - [ZCStudio_IconMaker_v6_Beta.zip](https://github.com/sZebuddi/ZC-Studio/raw/main/downloads/ZCStudio_IconMaker_v6_Beta.zip)
 - [ZCStudio_MDViewer_v1.2_Beta.zip](https://github.com/sZebuddi/ZC-Studio/raw/main/downloads/ZCStudio_MDViewer_v1.2_Beta.zip) *(new - with its source)*
@@ -20,8 +20,8 @@ They began as add-ons for E-PBIde (an enhanced PureBasic IDE) and work just as w
 
 ## The tools
 
-### ZC Studio Designer v2.4.1 Beta
-**New in 2.4:** a font for each control (font, size, bold, italic - in the Properties, a user's request); controls grow to fit a bigger font and shrink back, and wrap their text at the window's edge. *2.4.1:* the Label's own size / Bold are the Font row's now (one of each).
+### ZC Studio Designer v2.4.2 Beta
+**New in 2.4:** a font for each control (font, size, bold, italic - in the Properties, a user's request); controls grow to fit a bigger font and shrink back, and wrap their text at the window's edge. *2.4.1-2.4.2:* one size / Bold for the Label; menus stay open; overlapping controls outlined orange (in front) / blue (behind).
 A drag-and-drop designer for WebView GUIs - 31 widgets (a menu bar, buttons, inputs, tables, charts, gauges, knobs, LEDs, a terminal, a code box ...). **Generate** writes a .pb, a Dialog .xml and the .html page that compile straight away.
 - **Menus** - a Menu bar control and a Popup menu (right-click) on every control: one item per line, indent for submenus, shortcuts that work; a `Case` per item in the made .pb. *(new in 2.3)*
 - **Window handles** on both bottom corners, both sides and the bottom - size the design bigger or smaller (Shift keeps its shape); they stop at the controls (Alt = smaller anyway). *(new in 2.3)*
