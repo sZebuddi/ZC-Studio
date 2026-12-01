@@ -5,7 +5,7 @@ They began as add-ons for E-PBIde (an enhanced PureBasic IDE) and work just as w
 *Tools > Configure Tools*, point it at the exe, no arguments needed.
 
 **Download** - one zip per tool, unzip anywhere:
-- [ZCStudio_Designer_v2.4.2_Beta.zip](https://github.com/sZebuddi/ZC-Studio/raw/main/downloads/ZCStudio_Designer_v2.4.2_Beta.zip)
+- [ZCStudio_Designer_v2.5_Beta.zip](https://github.com/sZebuddi/ZC-Studio/raw/main/downloads/ZCStudio_Designer_v2.5_Beta.zip)
 - [ZCStudio_ConstantFinder_v1.8_Beta.zip](https://github.com/sZebuddi/ZC-Studio/raw/main/downloads/ZCStudio_ConstantFinder_v1.8_Beta.zip)
 - [ZCStudio_IconMaker_v6_Beta.zip](https://github.com/sZebuddi/ZC-Studio/raw/main/downloads/ZCStudio_IconMaker_v6_Beta.zip)
 - [ZCStudio_MDViewer_v1.2.1_Beta.zip](https://github.com/sZebuddi/ZC-Studio/raw/main/downloads/ZCStudio_MDViewer_v1.2.1_Beta.zip) *(new - with its source)*
@@ -20,7 +20,9 @@ They began as add-ons for E-PBIde (an enhanced PureBasic IDE) and work just as w
 
 ## The tools
 
-### ZC Studio Designer v2.4.2 Beta
+### ZC Studio Designer v2.5 Beta
+**New in 2.5:** 17 new widgets, 48 in all - Tabs (pages that hold controls), Splitter, Toolbar, Status bar, Tree view, File / folder box, Hyperlink, Calendar, Tags, Accordion, Search box, Password box, Icon button, Button group, Separator, Steps and Web page - and the Controls list in 8 groups with a Find box.
+
 **New in 2.4:** a font for each control (font, size, bold, italic - in the Properties, a user's request); controls grow to fit a bigger font and shrink back, and wrap their text at the window's edge. *2.4.1-2.4.2:* one size / Bold for the Label; menus stay open; overlapping controls outlined orange (in front) / blue (behind).
 A drag-and-drop designer for WebView GUIs - 31 widgets (a menu bar, buttons, inputs, tables, charts, gauges, knobs, LEDs, a terminal, a code box ...). **Generate** writes a .pb, a Dialog .xml and the .html page that compile straight away.
 - **Menus** - a Menu bar control and a Popup menu (right-click) on every control: one item per line, indent for submenus, shortcuts that work; a `Case` per item in the made .pb. *(new in 2.3)*
